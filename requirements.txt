@@ -1,0 +1,8 @@
+fastapi==0.138.0
+pydantic>=2.11,<3
+pillow==12.3.0
+openai==3.63.0
+google-genai==3.7.0
+python-dotenv>=1,<2
+httpx>=0.28,<1
+psycopg[binary]>=3.2,<4
