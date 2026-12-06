@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:05,500
+Mentalist turns a clean Click repository into five feature-development challenges for Harbor.
+
+2
+00:00:05,500 --> 00:00:12,100
+Every task starts at the same release commit. The original test suite passed before any feature was added.
+
+3
+00:00:12,100 --> 00:00:22,300
+For example, this task adds a command group that accepts unambiguous prefixes. Exact names win, and ambiguous input must list the possible commands.
+
+4
+00:00:22,300 --> 00:00:29,400
+Other tasks cover time parsing, context inheritance, streaming output, and isolated test runs.
+
+5
+00:00:29,400 --> 00:00:42,000
+One click builds all five packages. Here are the files from the downloaded duration task: instructions, metadata, a Docker environment, the solution patch, and a pytest verifier.
+
+6
+00:00:42,000 --> 00:00:50,000
+Harbor runs each task twice. The baseline agent makes no changes. The oracle applies the reference patch.
+
+7
+00:00:50,000 --> 00:01:00,000
+All five baselines scored zero. All five oracles scored one. The downloadable logs include the feature checks and upstream regression tests for each run.

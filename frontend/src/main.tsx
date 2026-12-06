@@ -20,6 +20,7 @@ import {
   Settings2,
   Fingerprint,
   Menu,
+  PanelTop,
   PanelLeftClose,
   PanelLeftOpen,
   KeyRound,
@@ -43,8 +44,10 @@ import {
   Methods,
   Settings,
 } from "./pages";
+import { CodingFactory } from "./factory";
 const nav = [
   ["/", "Overview", LayoutDashboard],
+  ["/factory", "Coding Task Factory", PanelTop],
   ["/datasets", "Dataset Studio", Layers3],
   ["/evaluate", "Evaluation Lab", FlaskConical],
   ["/failures", "Failure Explorer", ScanSearch],
@@ -107,7 +110,7 @@ function Shell() {
         <nav>
           {nav.map(([p, n, I], i) => (
             <div key={p}>
-              {i === 6 && <div className="navGroup">Resources</div>}
+              {i === 7 && <div className="navGroup">Resources</div>}
               <NavLink
                 end
                 title={n}
@@ -186,6 +189,7 @@ function Shell() {
           <Routes>
             {[
               Overview,
+              CodingFactory,
               Studio,
               Lab,
               Explorer,

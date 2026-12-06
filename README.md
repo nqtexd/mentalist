@@ -107,3 +107,7 @@ The implementation measures performance only after a configured live model retur
 ## Vercel deployment
 
 Deploy the repository root. Vercel builds the React UI and routes /api requests to the Python function. Connect a Postgres integration from the Vercel Marketplace and enable its DATABASE_URL or POSTGRES_URL for Production. Postgres stores benchmark metadata, validated PNG bytes, review flags and evaluation records. The local SQLite workflow remains available. Set provider credentials in Vercel environment settings and redeploy. Enable deployment protection for access-controlled evaluations. Hosted runs execute inside a bounded request and reject configurations exceeding the function budget.
+
+## Harbor coding tasks (Track 1)
+
+Open **Coding Task Factory** in the running application to generate Harbor 0.25.0 packages. Five distinct feature tasks target a clean Click release. The [Track 1 guide](docs/track1.md) explains local generation, Docker verification, grading, and the task contracts.

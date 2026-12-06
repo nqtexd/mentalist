@@ -1,0 +1,22 @@
+{
+  "context-value": {
+    "nop": 0.0,
+    "oracle": 1.0
+  },
+  "duration-option": {
+    "nop": 0.0,
+    "oracle": 1.0
+  },
+  "json-lines": {
+    "nop": 0.0,
+    "oracle": 1.0
+  },
+  "prefix-group": {
+    "nop": 0.0,
+    "oracle": 1.0
+  },
+  "runner-matrix": {
+    "nop": 0.0,
+    "oracle": 1.0
+  }
+}

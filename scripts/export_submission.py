@@ -19,7 +19,17 @@ ROOT_FILES = [
     "LICENSE",
 ]
 SOURCE_FILES = {
-    "backend": ["requirements.txt", "Dockerfile", "app/*.py", "tests/*.py"],
+    "backend": [
+        "requirements.txt",
+        "Dockerfile",
+        "app/*.py",
+        "app/task_factory/*.py",
+        "app/task_factory/*.json",
+        "app/task_factory/Dockerfile",
+        "app/task_factory/*.gz",
+        "app/task_factory/*.txt",
+        "tests/*.py",
+    ],
     "frontend": [
         "package*.json",
         "Dockerfile",
@@ -31,9 +41,10 @@ SOURCE_FILES = {
         "src/*.ts",
         "src/*.tsx",
         "src/*.css",
+        "public/assets/*.zip",
         "tests/*.ts",
     ],
-    "docs": ["*.md"],
+    "docs": ["*.md", "track1/*.zip", "track1/*.mp4", "track1/*.srt"],
     "scripts": ["*.py", "*.mjs"],
 }
 
@@ -61,3 +72,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

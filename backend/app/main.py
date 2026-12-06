@@ -15,6 +15,8 @@ from .metrics import metrics
 from .worker import Experiment, evaluate
 from .reporting import report
 
+from .task_factory.routes import router as factory_router
+
 tasks = set()
 
 
@@ -29,6 +31,7 @@ async def lifespan(app):
 
 
 app = FastAPI(title="Mentalist Visual Reliability Lab", lifespan=lifespan)
+app.include_router(factory_router)
 
 
 def one(sql, ident):

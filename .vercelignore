@@ -15,3 +15,4 @@ scripts
 **/*.log
 backend/tests
 frontend/tests
+output/
